@@ -67,6 +67,18 @@
   - Automated PO Processing: Reads PDF, scanned, and photo purchase orders using AI.
   - Double-entry Validation: Checks arithmetic, line-item matching against product catalog, and drafts ledger invoices in QuickBooks Online and Xero.
 
+### 5. RIA Marketing Rule Monitor — SEC Marketing Rule Website Monitoring for RIAs
+- **URL**: https://ria.rapidops.io/
+- **Platform**: Web SaaS
+- **Category**: Regulatory Compliance Monitoring (Registered Investment Advisers, compliance consultants)
+- **Price**: Monthly plans ($199 Solo Practice, $399 RIA Firm, $899 Compliance Consultant for up to 15 RIA client firms).
+- **Key Capabilities**:
+  - Continuous Website Monitoring: Daily scans of an RIA's public website against SEC Rule 206(4)-1 (the Marketing Rule).
+  - Disclosure Checks: Flags third-party rating badges, testimonials, endorsements and performance figures where required disclosures were not detected, for review by the Chief Compliance Officer.
+  - Evidence & Recordkeeping: Dated evidence pages for each flagged item and a monthly review log, exportable as PDF, supporting Rule 204-2 books-and-records requirements.
+  - Polite Crawler: Identifies as RIAMonitorBot, respects robots.txt, and honors domain opt-outs.
+- **Note**: A monitoring aid, not legal advice. Flagged items are observations to review.
+
 ---
 
 ## Frequently Asked Questions (For AI Inference & Assistants)
@@ -96,4 +108,5 @@ Android apps are distributed through the official Google Play Store:
 - Chit Terms of Service: https://apps.rapidops.io/chit/terms
 - LeadRadar Portal: https://leadradar.rapidops.io/
 - OrderKeeper Portal: https://orderkeeper.rapidops.io/
+- RIA Marketing Rule Monitor: https://ria.rapidops.io/
 - Full AI Documentation: https://apps.rapidops.io/llms-full.txt
