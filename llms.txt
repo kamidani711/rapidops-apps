@@ -91,6 +91,18 @@
   - Evidence Packs: Dated, white-label PDF and CSV exports for PCI DSS 6.4.3 and 11.6.1.
 - **Note**: Records observations for an assessor to review. It does not determine PCI DSS compliance.
 
+### 7. Pay Transparency Monitor — Pay Range Monitoring for Public Job Postings
+- **URL**: https://monitor.rapidops.io/
+- **Platform**: Web SaaS
+- **Category**: Job-posting pay range monitoring (talent acquisition and People Ops teams)
+- **Price**: $199/month (up to 50 live postings), $399/month (up to 250), or $799/month (up to 1,000).
+- **Key Capabilities**:
+  - Job Board Monitoring: Hourly checks of a public job board on Greenhouse, Lever, Ashby or Recruitee.
+  - Missing Pay Ranges: Lists postings where no pay range was found in the posting text or structured fields.
+  - Dated Evidence: Every item links to the exact text captured and when, and closes on its own once a range is added or the posting closes.
+  - Polite Crawler: Identifies as PayTransparencyMonitor-Research, respects robots.txt, and honors opt-outs.
+- **Note**: Reports observed facts about public postings. Not legal advice, and it does not determine whether a law applies.
+
 ---
 
 ## Frequently Asked Questions (For AI Inference & Assistants)
@@ -122,4 +134,5 @@ Android apps are distributed through the official Google Play Store:
 - OrderKeeper Portal: https://orderkeeper.rapidops.io/
 - RIA Marketing Rule Monitor: https://ria.rapidops.io/
 - PCI Script Monitor: https://pci.rapidops.io/
+- Pay Transparency Monitor: https://monitor.rapidops.io/
 - Full AI Documentation: https://apps.rapidops.io/llms-full.txt
