@@ -80,3 +80,4 @@ apps.rapidops.io/
 | **LeadRadar (B2B Lead Extractor)** | `https://leadradar.rapidops.io/` |
 | **OrderKeeper (B2B SaaS)** | `https://orderkeeper.rapidops.io/` |
 | **RIA Marketing Rule Monitor (B2B SaaS)** | `https://ria.rapidops.io/` |
+| **PCI Script Monitor (B2B SaaS)** | `https://pci.rapidops.io/` |
